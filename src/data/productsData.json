@@ -1,0 +1,67 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Wireless Mouse",
+      "price": 25.99,
+      "description": "Ergonomic 2.4GHz wireless mouse.",
+      "category": "Electronics"
+    },
+    {
+      "id": 2,
+      "title": "Mechanical Keyboard",
+      "price": 89.49,
+      "description": "RGB backlit mechanical keyboard with blue switches.",
+      "category": "Electronics"
+    },
+    {
+      "id": "4911",
+      "title": "Test 1 ",
+      "price": 100,
+      "description": "this is test 1",
+      "category": "Electronics"
+    },
+    {
+      "id": "ae04",
+      "title": "Test 2",
+      "price": 200,
+      "description": "this is test 2",
+      "category": "Electronics"
+    },
+    {
+      "id": "ffa3",
+      "title": "Test 3 ",
+      "price": 300,
+      "description": "this is test 3",
+      "category": "Electronics"
+    },
+    {
+      "id": "e086",
+      "title": "Test 4",
+      "price": 400,
+      "description": "this is test 4",
+      "category": "Electronics"
+    },
+    {
+      "id": "5ff4",
+      "title": "Test 5",
+      "price": 500,
+      "description": "this is test 5",
+      "category": "Electronics"
+    },
+    {
+      "id": "deef",
+      "title": "Test 6",
+      "price": 600,
+      "description": "this is test 4",
+      "category": "Electronics"
+    },
+    {
+      "id": "647b",
+      "title": "Test 7",
+      "price": 700,
+      "description": "this is test 7",
+      "category": "Electronics"
+    }
+  ]
+}
